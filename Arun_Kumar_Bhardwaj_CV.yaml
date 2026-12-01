@@ -109,11 +109,14 @@ cv:
 
 design:
   theme: engineeringresumes
+  header:
+    connections:
+      phone_number_format: international
   page:
     top_margin: 0.4in
     bottom_margin: 0.4in
   templates:
-    top_note: "*LAST_UPDATED MONTH_ABBREVIATION DAY, YEAR*"
+    top_note: "*Last updated MONTH_ABBREVIATION DAY, YEAR*"
     education_entry:
       main_column: "**DEGREE**, AREA -- INSTITUTION, LOCATION\nSUMMARY\nHIGHLIGHTS"
       date_and_location_column: DATE

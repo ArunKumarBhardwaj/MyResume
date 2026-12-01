@@ -1,0 +1,22 @@
+name: Resume
+
+# Rebuilds the PDF + PNG previews whenever the CV YAML changes and commits
+# them to rendercv_output/. Uses the reusable workflow from
+# https://github.com/EndLess728/resume-builder (pinned to v1 for compatible updates).
+
+on:
+  push:
+    branches: [main]
+    paths: ["Arun_Kumar_Bhardwaj_CV.yaml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write # lets the workflow commit rendercv_output/
+
+jobs:
+  build:
+    uses: EndLess728/resume-builder/.github/workflows/build-resume.yml@v1
+    with:
+      cv_file: Arun_Kumar_Bhardwaj_CV.yaml
+      update_npm_stats: false # no npm packages on this CV
+    secrets: inherit
