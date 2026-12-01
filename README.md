@@ -11,7 +11,13 @@ Public repo — anyone can open or download:
 - **[View](https://github.com/ArunKumarBhardwaj/MyResume/blob/main/rendercv_output/Arun_Kumar_Bhardwaj_CV.pdf)**
 - **[Download](https://github.com/ArunKumarBhardwaj/MyResume/raw/main/rendercv_output/Arun_Kumar_Bhardwaj_CV.pdf)**
 
-The PDF updates whenever `rendercv_output/` is pushed to `main` (or via the Generate Resume Actions workflow when the YAML changes).
+[![Resume preview](rendercv_output/Arun_Kumar_Bhardwaj_CV_1.png)](https://github.com/ArunKumarBhardwaj/MyResume/blob/main/rendercv_output/Arun_Kumar_Bhardwaj_CV.pdf)
+
+## Auto-build
+
+Pushing a change to `Arun_Kumar_Bhardwaj_CV.yaml` on `main` runs the **Resume** workflow (`.github/workflows/resume.yml`), which re-renders the PDF and PNG previews and commits them to `rendercv_output/`. You can also run it by hand from **Actions → Resume → Run workflow**.
+
+It uses the reusable workflow from [EndLess728/resume-builder](https://github.com/EndLess728/resume-builder), pinned to `@v1`. Optional Google Drive upload and Telegram notifications switch on by adding the matching secrets (see that repo's README).
 
 ## Quick Start
 
@@ -34,3 +40,4 @@ rendercv render --watch Arun_Kumar_Bhardwaj_CV.yaml
 ## Built With
 
 - [RenderCV](https://docs.rendercv.com/) — CV generator from YAML
+- [resume-builder](https://github.com/EndLess728/resume-builder) — GitHub Actions workflow that builds the PDF
