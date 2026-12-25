@@ -12,9 +12,12 @@ cv:
     - fontawesome_icon: github
       placeholder: github.com/ArunKumarBhardwaj
       url: https://github.com/ArunKumarBhardwaj
+    - fontawesome_icon: linkedin
+      placeholder: linkedin.com/in/arun-bhardwaj-b1828b210
+      url: https://www.linkedin.com/in/arun-bhardwaj-b1828b210
   sections:
     summary:
-      - React Native & Expo Developer with 4 years of experience delivering cross-platform iOS and Android apps with TypeScript, Redux/state management, REST APIs, and CI/CD release pipelines. Strong collaborator who mentors peers, communicates clearly with stakeholders, and owns end-to-end feature delivery from architecture through App Store and Play Store releases.
+      - React Native & Expo Developer with 4 years of experience delivering cross-platform iOS and Android apps with TypeScript, JavaScript, Redux/state management, REST APIs, and CI/CD release pipelines. Strong collaborator who mentors peers, communicates with stakeholders, and owns end-to-end feature delivery from architecture through App Store and Play Store releases.
     experience:
       - company: ITechnolabs Software Pvt Ltd.
         position: Software Engineer
@@ -77,7 +80,7 @@ cv:
           - Built Google Maps live location tracking with route polylines and geofencing; enabled Stripe wallet top-ups, pay-as-you-go payments, and push notifications.
       - name: POV Social Media App
         highlights:
-          - Constructed Instagram-like Reels & Stories using HLS video streaming and prefetching for zero-latency playback.
+          - Constructed Instagram-like Reels & Stories using HLS video streaming and prefetching for low-latency playback.
           - Deployed FFmpeg compression and a background upload service for large media files on React Native.
           - Incorporated IMGLY SDK for editing, WebSockets for real-time chat, and Firebase (FCM) push notifications.
     skills:
