@@ -7,10 +7,10 @@ cv:
   phone: "+918859099380"
   custom_connections:
     - fontawesome_icon: link
-      placeholder: Portfolio
+      placeholder: arunbhardwaj.vercel.app
       url: https://arunbhardwaj.vercel.app
     - fontawesome_icon: linkedin
-      placeholder: LinkedIn
+      placeholder: linkedin.com/in/arun-bhardwaj-b1828b210
       url: https://www.linkedin.com/in/arun-bhardwaj-b1828b210
   sections:
     summary:
@@ -110,6 +110,8 @@ cv:
 design:
   theme: engineeringresumes
   header:
+    space_below_name: 0.4cm
+    space_below_headline: 0.4cm
     connections:
       phone_number_format: international
   page:
@@ -125,6 +127,8 @@ design:
       main_column: "**NAME** -- LOCATION\nSUMMARY\nHIGHLIGHTS"
       date_and_location_column: DATE
   typography:
+    # No hyphenation: split words (naviga-tion) break ATS keyword matching
+    alignment: justified-with-no-hyphenation
     line_spacing: 0.4em
   section_titles:
     space_above: 0.4cm
