@@ -9,9 +9,9 @@ cv:
     - fontawesome_icon: link
       placeholder: arunbhardwaj.vercel.app
       url: https://arunbhardwaj.vercel.app
-    - fontawesome_icon: linkedin
-      placeholder: linkedin.com/in/arun-bhardwaj-b1828b210
-      url: https://www.linkedin.com/in/arun-bhardwaj-b1828b210
+    - fontawesome_icon: github
+      placeholder: github.com/ArunKumarBhardwaj
+      url: https://github.com/ArunKumarBhardwaj
   sections:
     summary:
       - React Native & Expo Developer with 4 years of experience delivering cross-platform iOS and Android apps with TypeScript, Redux/state management, REST APIs, and CI/CD release pipelines. Strong collaborator who mentors peers, communicates clearly with stakeholders, and owns end-to-end feature delivery from architecture through App Store and Play Store releases.
