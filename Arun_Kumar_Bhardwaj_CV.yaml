@@ -19,7 +19,7 @@ cv:
       - company: ITechnolabs Software Pvt Ltd.
         position: Software Engineer
         start_date: 2024-10
-        end_date: present
+        end_date: 2026-12-18
         location: Mohali, Punjab
         highlights:
           - Directed cross-platform React Native/Expo feature delivery for iOS and Android, owning UI architecture, navigation, and Redux/state management.
